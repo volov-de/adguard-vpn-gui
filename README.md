@@ -52,7 +52,7 @@ sudo apt-get install python3-module-PyQt5
 
 1.  Скачайте скрипт:
     ```bash
-    wget https://raw.githubusercontent.com/your-username/repo/main/adguard-vpn-gui.py
+    wget https://raw.githubusercontent.com/volov-de/adguard-vpn-gui/main/adguard-vpn-gui.py
     ```
 2.  Переместите его в системную папку и сделайте исполняемым (мы уберем расширение .py для удобства):
     ```bash
@@ -68,6 +68,7 @@ sudo apt-get install python3-module-PyQt5
 
 1.  Создайте файл ярлыка:
     ```bash
+    mkdir -p ~/.local/share/applications
     nano ~/.local/share/applications/adguard-vpn.desktop
     ```
 
